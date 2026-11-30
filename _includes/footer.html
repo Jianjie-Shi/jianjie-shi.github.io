@@ -1,31 +1,7 @@
-{% include base_path %}
 {% assign language = page.lang | default: 'en' %}
 {% assign labels = site.data.languages[language] %}
 
-{% if site.author.github or site.author.bitbucket or site.atom_feed.hide != true %}
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    {% if site.data.ui-text[site.locale].follow_label %}
-      <li><strong>{{ labels.follow }}</strong></li>
-    {% endif %}
-    {% if site.author.github %}
-      <li><a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
-    {% endif %}
-    {% if site.author.bitbucket %}
-      <li><a href="http://bitbucket.org/{{ site.author.bitbucket }}"><i class="fab fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
-    {% endif %}
-    {% if site.atom_feed.hide != true %}
-    <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].feed_label | default: "Feed" }}</a></li>
-    {% endif %}
-  </ul>
-</div>
+<p class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ labels.author_name | default: site.name | default: site.title }}</p>
+{% if site.author.email %}
+<a class="page__footer-contact" href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>
 {% endif %}
-
-<div class="page__footer-copyright">
-  &copy; {{ site.time | date: '%Y' }} {{ labels.author_name | default: site.name | default: site.title }}.
-  {% if language == 'zh' %}
-  本站由 <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> 驱动，采用 <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a> 主题（基于 <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>）。
-  {% else %}
-  {{ labels.powered_by }} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.
-  {% endif %}
-</div>
