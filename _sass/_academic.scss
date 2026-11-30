@@ -1,0 +1,119 @@
+/* Shared presentation for research, teaching, and CV entries. */
+.archive {
+  .academic-section {
+    margin-top: 2rem;
+  }
+
+  .academic-section__title {
+    margin: 0 0 0.75rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  .academic-list {
+    margin-top: 1rem;
+    border-top: 1px solid #dfe5e8;
+  }
+
+  .academic-entry,
+  .cv-entry {
+    padding: 1.15rem 0;
+    border-bottom: 1px solid #e5eaed;
+    min-width: 0;
+  }
+
+  .academic-entry__title,
+  .cv-entry__title {
+    margin: 0 0 0.4rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 600;
+    overflow-wrap: break-word;
+
+    a {
+      color: $text-color;
+      text-decoration: none;
+
+      &:hover,
+      &:focus {
+        color: #28798b;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .academic-meta {
+    margin: 0.25rem 0;
+    color: #5d6871;
+    font-size: 0.875rem;
+    line-height: 1.6;
+  }
+
+  .academic-details {
+    margin: 0.35rem 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .academic-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 1.25rem;
+    margin: 0.55rem 0 0;
+    font-size: 0.875rem;
+
+    a { color: #28798b; }
+    .academic-meta { margin: 0; }
+  }
+
+  .academic-badge {
+    display: inline-block;
+    padding: 0.1rem 0.5rem;
+    border-radius: 3px;
+    background: #edf3f5;
+    color: #385c66;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  .cv-download {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+    margin: 1.25rem 0 2rem;
+    padding: 1rem 1.25rem;
+    background: #f4f7f8;
+    border-left: 3px solid #4f8996;
+
+    .btn { margin: 0; font-size: 0.875rem; text-decoration: none; }
+    .academic-meta { margin: 0; }
+  }
+
+  .cv-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+
+  .cv-entry__date {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 0.3em;
+    margin: 0;
+    color: #5d6871;
+    font-size: 0.875rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.6;
+
+    span { white-space: nowrap; }
+  }
+
+  .cv-entry__body { min-width: 0; }
+
+  @media (max-width: 600px) {
+    .cv-download { padding: 1rem; }
+  }
+}

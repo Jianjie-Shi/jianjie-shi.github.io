@@ -1,0 +1,22 @@
+en:
+  home: /
+  name: English
+  menu: Open navigation menu
+  contact: Contact
+  email: Email
+  follow: "Follow:"
+  sitemap: Sitemap
+  powered_by: Powered by
+zh:
+  home: /zh/
+  name: 中文
+  menu: 打开导航菜单
+  contact: 联系方式
+  email: 电子邮件
+  follow: "关注："
+  sitemap: 网站地图
+  powered_by: 基于
+  role: 助理教授
+  bio: 湖南大学金融与统计学院保险与精算系
+  location: 中国，长沙
+  employer: 湖南大学

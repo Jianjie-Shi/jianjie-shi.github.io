@@ -1,0 +1,46 @@
+{% assign cv_language = page.lang | default: 'en' %}
+<div class="cv-download">
+  <a class="btn btn--primary" href="{{ '/files/Jianjie_Shi_CV.pdf' | relative_url }}" download="Jianjie_Shi_CV.pdf">{% if cv_language == 'zh' %}下载英文简历（PDF）{% else %}Download CV (PDF){% endif %}</a>
+  <p class="academic-meta">{% if cv_language == 'zh' %}更新于 2026 年 11 月{% else %}Updated November 2026{% endif %}</p>
+</div>
+
+{% for section in site.data.cv %}
+<section class="academic-section">
+  <h2 class="academic-section__title">{{ section.title[cv_language] | escape }}</h2>
+  <div class="academic-list">
+    {% for entry in section.entries %}
+    <article class="cv-entry">
+      {% if cv_language == 'zh' %}{% assign date_separator = '至' %}{% else %}{% assign date_separator = '–' %}{% endif %}
+      {% assign date_parts = entry.period[cv_language] | split: date_separator %}
+      {% assign date_end = date_parts[1] | strip %}
+      <p class="cv-entry__date"><span>{{ date_parts[0] | strip | escape }}</span>{% if date_parts.size > 1 %} <span>{{ date_separator }}{% unless date_end == '今' %}&nbsp;{% endunless %}{{ date_end | escape }}</span>{% endif %}</p>
+      <div class="cv-entry__body">
+        <h3 class="cv-entry__title">{{ entry.institution[cv_language] | escape }}</h3>
+        <p class="academic-meta">{{ entry.location[cv_language] | escape }}</p>
+        {% if entry.roles %}
+          {% for role in entry.roles[cv_language] %}
+        <p class="academic-details"><strong>{{ role | escape }}</strong></p>
+          {% endfor %}
+        {% else %}
+        <p class="academic-details"><strong>{{ entry.role[cv_language] | escape }}</strong></p>
+        {% endif %}
+        {% for detail in entry.details[cv_language] %}
+        <p class="academic-details">{{ detail | escape }}</p>
+        {% endfor %}
+        {% if entry.thesis %}
+        <p class="academic-details">{% if cv_language == 'zh' %}博士论文{% else %}Thesis{% endif %}: <em>{{ entry.thesis | escape }}</em></p>
+        {% endif %}
+        {% if entry.supervisors %}
+        <p class="academic-details">{% if cv_language == 'zh' %}导师{% else %}Supervisors{% endif %}: {{ entry.supervisors[cv_language] | escape }}</p>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+<section class="academic-section">
+  <h2 class="academic-section__title">{% if cv_language == 'zh' %}研究成果{% else %}Research{% endif %}</h2>
+  <p class="academic-details">{% if cv_language == 'zh' %}<a href="{{ '/zh/publications/' | relative_url }}">已发表论文</a> · <a href="{{ '/zh/working-papers/' | relative_url }}">工作论文</a>{% else %}<a href="{{ '/publications/' | relative_url }}">Publications</a> · <a href="{{ '/working-papers/' | relative_url }}">Working Papers</a>{% endif %}</p>
+</section>

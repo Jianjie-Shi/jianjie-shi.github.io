@@ -1,0 +1,13 @@
+{% assign language = page.lang | default: 'en' %}
+<section class="academic-section">
+  <h2 class="academic-section__title">{% if language == 'zh' %}期刊论文{% else %}Journal articles{% endif %}</h2>
+  <div class="academic-list">
+    {% for post in site.publications reversed %}
+    <article class="academic-entry">
+      <h3 class="academic-entry__title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+      <p class="academic-meta"><em>{{ post.venue | escape }}</em> · {{ post.date | date: '%Y' }}</p>
+      <p class="academic-actions"><a href="{{ post.url | relative_url }}">{% if language == 'zh' %}英文摘要{% else %}Abstract{% endif %}</a>{% if post.paperurl %}<a href="{{ post.paperurl }}">{% if language == 'zh' %}期刊页面（DOI）{% else %}Journal article (DOI){% endif %}</a>{% endif %}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>

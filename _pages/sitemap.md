@@ -5,33 +5,23 @@ permalink: /sitemap/
 author_profile: true
 ---
 
-{% include base_path %}
+## Pages
 
-A list of all the posts and pages found on the site. For you robots out there is an [XML version]({{ base_path }}/sitemap.xml) available for digesting as well.
+- [About]({{ '/' | relative_url }})
+- [Publications]({{ '/publications/' | relative_url }})
+- [Working Papers]({{ '/working-papers/' | relative_url }})
+- [Talks]({{ '/talks/' | relative_url }})
+- [Teaching]({{ '/teaching/' | relative_url }})
+- [Curriculum Vitae]({{ '/cv/' | relative_url }})
 
-<h2>Pages</h2>
-{% for post in site.pages %}
-  {% include archive-single.html %}
+## Publications
+
+{% for post in site.publications reversed %}
+- [{{ post.title }}]({{ post.url | relative_url }})
 {% endfor %}
 
-<h2>Posts</h2>
-{% for post in site.posts %}
-  {% include archive-single.html %}
-{% endfor %}
+## 中文页面
 
-{% capture written_label %}'None'{% endcapture %}
-
-{% for collection in site.collections %}
-{% unless collection.output == false or collection.label == "posts" %}
-  {% capture label %}{{ collection.label }}{% endcapture %}
-  {% if label != written_label %}
-  <h2>{{ label }}</h2>
-  {% capture written_label %}{{ label }}{% endcapture %}
-  {% endif %}
-{% endunless %}
-{% for post in collection.docs %}
-  {% unless collection.output == false or collection.label == "posts" %}
-  {% include archive-single.html %}
-  {% endunless %}
-{% endfor %}
+{% for link in site.data.navigation.zh %}
+- [{{ link.title }}]({{ link.url | relative_url }})
 {% endfor %}

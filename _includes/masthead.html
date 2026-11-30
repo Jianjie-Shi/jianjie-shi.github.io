@@ -1,20 +1,26 @@
 {% include base_path %}
+{% assign language = page.lang | default: 'en' %}
+{% assign labels = site.data.languages[language] %}
+{% assign nav_key = 'main' %}
+{% if language == 'zh' %}{% assign nav_key = 'zh' %}{% endif %}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
+        <button type="button" aria-label="{{ labels.menu }}"><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ labels.home | relative_url }}">{{ site.name }}</a></li>
+          {% for link in site.data.navigation[nav_key] %}
+            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
           {% endfor %}
+          <li class="masthead__menu-item">
+            {% if language == 'zh' %}
+              <a href="{{ page.lang_pair | default: '/' | relative_url }}" lang="en" hreflang="en">English</a>
+            {% else %}
+              <a href="{{ page.lang_pair | default: '/zh/' | relative_url }}" lang="zh" hreflang="zh">中文</a>
+            {% endif %}
+          </li>
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>

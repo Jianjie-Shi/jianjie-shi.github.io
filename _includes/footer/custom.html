@@ -1,3 +1,2 @@
-<!-- start custom footer snippets -->
-<a href="/sitemap/">Sitemap</a>
-<!-- end custom footer snippets -->
+{% assign language = page.lang | default: 'en' %}
+<a href="{{ '/sitemap/' | relative_url }}">{{ site.data.languages[language].sitemap }}</a>

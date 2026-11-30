@@ -1,0 +1,15 @@
+{% assign teaching_language = page.lang | default: 'en' %}
+{% for institution in site.data.teaching %}
+<section class="academic-section">
+  <h2 class="academic-section__title">{{ institution.institution[teaching_language] | escape }}</h2>
+  <div class="academic-list">
+    {% for course in institution.courses %}
+    <article class="academic-entry">
+      <h3 class="academic-entry__title">{{ course.title | escape }}</h3>
+      <p class="academic-meta"><span class="academic-badge">{{ course.role[teaching_language] | escape }}</span> · {{ course.period[teaching_language] | escape }}</p>
+      <p class="academic-meta">{% if teaching_language == 'zh' %}课程代码{% else %}Course code{% if course.codes contains '/' %}s{% endif %}{% endif %}: {{ course.codes | escape }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

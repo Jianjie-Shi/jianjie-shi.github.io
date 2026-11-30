@@ -1,51 +1,80 @@
-# Academic Pages
+# Jianjie Shi's personal homepage
 
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
+Academic website built with Jekyll and the AcademicPages theme, hosted at
+https://jianjie-shi.github.io/.
 
-Academic Pages is a Github Pages template for academic websites.
+## Content
 
-# Getting Started
+- `_pages/about.md`: personal introduction and research interests.
+- `_publications/`: the two published articles, their abstracts, and DOI links.
+- `_pages/working-papers.md` and `_data/working_papers.yml`: working papers and submission statuses from the November 2026 CV.
+- `_pages/zh/`: Chinese versions of the six main pages.
+- `_pages/talks.md`: conference presentations from the latest CV.
+- `_data/teaching.yml`: bilingual teaching experience, shared by both teaching pages.
+- `_data/cv.yml`: bilingual appointments and education, shared by both CV pages.
+- `_includes/publication-list.html`: compact publication listings; full abstracts and citations remain on each paper's page.
+- `files/Jianjie_Shi_CV.pdf`: the full CV (November 2026).
+- `_config.yml`: profile, contact details, and site metadata.
+- `_data/navigation.yml`: English and Chinese navigation.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+Template posts, publications, talks, teaching records, portfolio entries, demo
+pages, comments, and sample PDFs have been removed. Unused template sections are
+not published. Shared theme layouts and assets are retained for future additions.
 
-See more info at https://academicpages.github.io/
+## Updating the CV
 
-## Running Locally
+Replace `files/Jianjie_Shi_CV.pdf` with the latest PDF using the same filename.
+Update the date in `_includes/cv-overview.html` and overview in `_data/cv.yml`. When your appointment or contact
+details change, also update `_pages/about.md` and `_config.yml`.
 
-When you are initially working your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+## Local preview
 
-1. Clone the repository and made updates as detailed above.
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+To install preview dependencies inside the ignored `local/` directory:
 
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
+```sh
+./scripts/setup-preview.sh
+./scripts/preview.sh
+```
 
-# Maintenance
+The preview Gemfile pins the renderer and active plugins to the versions listed
+by [GitHub Pages](https://pages.github.com/versions/), avoiding unrelated theme
+and plugin dependencies. The original deployment Gemfile remains available.
 
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+The preview script uses project-local gems from `local/gems` when installed,
+otherwise your standard Bundler environment. The machine-specific package mirror
+configuration and cached dependencies live under ignored `local/`. The setup
+script uses the [USTC RubyGems mirror](https://mirrors.ustc.edu.cn/help/rubygems.html)
+and selects a matching installed macOS SDK when Apple Ruby needs it. To choose
+another source, set `PREVIEW_GEM_MIRROR`. No global Ruby or SDK settings are changed; the Gemfile
+continues to use the official RubyGems source.
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
+Open http://127.0.0.1:4000/ for English or http://127.0.0.1:4000/zh/ for Chinese. To verify a production build:
 
-## Bugfixes and enhancements
+```sh
+./scripts/preview.sh build
+```
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
+The preview uses polling to detect file changes reliably on this Mac. Refresh the
+browser after a successful rebuild to view your edits.
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+## Publishing
+
+The existing repository uses the `master` branch. After reviewing changes, merge
+or push them to the branch configured in GitHub Settings → Pages and check the
+Pages deployment result. Keep the existing GitHub Pages hosting configuration.
+
+## Theme credits
+
+Based on [AcademicPages](https://github.com/academicpages/academicpages.github.io),
+a fork of [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes).
+The original theme's MIT license is preserved in `LICENSE`.
+
+## Languages and working papers
+
+English is the default. Each main page has a corresponding Chinese page under
+`/zh/` and a language switch that keeps the current section. Update both versions
+when changing prose. Publication metadata and working-paper titles are shared.
+Working-paper submission statuses are maintained independently of the PDF. SSRN
+links are included only for confirmed versions; SSRN titles may differ slightly
+from the CV title. The full CV remains the original English PDF. No personal photograph is required;
+the existing neutral placeholder is retained.

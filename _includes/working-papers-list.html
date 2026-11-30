@@ -1,0 +1,14 @@
+{% assign language = page.lang | default: 'en' %}
+<div class="academic-list working-papers-list">
+  {% for paper in site.data.working_papers %}
+  <article class="academic-entry">
+    <h2 class="academic-entry__title">{{ paper.title | escape }}</h2>
+    {% if paper.status == 'submitted' and paper.journal != '' %}
+    <p class="academic-meta">{% if language == 'zh' %}已投稿至{% else %}Submitted to{% endif %} <em>{{ paper.journal | escape }}</em></p>
+    {% endif %}
+    {% if paper.ssrn_url %}
+    <p class="academic-actions"><a href="{{ paper.ssrn_url }}">{% if language == 'zh' %}SSRN 版本{% else %}SSRN version{% endif %}</a>{% if paper.ssrn_year %}<span class="academic-meta">{% if language == 'zh' %}{{ paper.ssrn_year }} 年预印本{% else %}{{ paper.ssrn_year }} preprint{% endif %}</span>{% endif %}</p>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>

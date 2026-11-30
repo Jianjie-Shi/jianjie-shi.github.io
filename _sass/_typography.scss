@@ -1,0 +1,46 @@
+/* Readable type sizes with system fonts for both English and Chinese. */
+body {
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.page__title {
+  margin-bottom: 1rem;
+  font-size: 1.75rem;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.page__content,
+.archive {
+  p { margin-top: 0; }
+  li + li { margin-top: 0.4rem; }
+}
+
+.page__content p { margin-bottom: 1.15rem; }
+
+.masthead {
+  font-size: 0.925rem;
+  line-height: 1.5;
+}
+
+.sidebar {
+  p, li { font-size: 0.875rem; line-height: 1.6; }
+  .author__name { font-size: 1.05rem; }
+  .author__pronouns { font-weight: 500; }
+  .author__urls-wrapper button { white-space: nowrap; }
+}
+
+html[lang="zh"] {
+  .page__content { line-height: 1.85; }
+  .page__title { letter-spacing: 0; }
+}
+
+@media (max-width: 600px) {
+  .page__title { font-size: 1.6rem; }
+}

@@ -10,8 +10,8 @@
 locale                   : "en-US"
 title                    : "Jianjie Shi's Personal Homepage"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
+name                     : &name "Jianjie Shi"
+description              : &description "Jianjie Shi is an Assistant Professor at Hunan University, working on insurance, actuarial studies, and Bayesian econometrics."
 url                      : https://jianjie-shi.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Jianjie-Shi/jianjie-shi.github.io"
@@ -23,16 +23,16 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Jianjie Shi"
-  pronouns         : "PhD Candidate"  
-  bio              : "Department of Econometrics and Business Statistics, Monash Business School, Monash University"
-  location         : "Melbourne, Australia"
-  employer         : # "Monash University"
+  pronouns         : "Assistant Professor"
+  bio              : "Department of Insurance and Actuarial Science, College of Finance and Statistics, Hunan University"
+  location         : "Changsha, China"
+  employer         : "Hunan University"
   uri              : # URL
-  email            : "jianjie.shi@monash.edu" 
+  email            : "jianjieshi@hnu.edu.cn"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=HTQbr-wAAAAJ&hl=zh-CN&oi=ao"
+  googlescholar    : "https://scholar.google.com/citations?user=fhez91wAAAAJ&hl=en&oi=ao"
   impactstory      : # URL
   orcid            : "https://orcid.org/0009-0004-4901-534X"
   semantic         : # URL
@@ -90,7 +90,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
@@ -120,7 +120,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # No blog is currently published.
   path                   : # blank (default) uses feed.xml
 
 
@@ -174,6 +174,8 @@ exclude:
   - Capfile
   - config
   - Gemfile
+  - Gemfile.preview
+  - Gemfile.preview.lock
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
@@ -184,6 +186,10 @@ exclude:
   - README
   - tmp
   - vendor
+  - local
+  - scripts
+  - markdown_generator
+  - CONTRIBUTING.md
 keep_files:
   - .git
   - .svn
@@ -213,16 +219,7 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 
@@ -294,23 +291,17 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Shanghai
 
 
 # Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
 # mimic GitHub Pages with --safe
 whitelist:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
+  - jekyll-redirect-from
 
 
 # Archives
@@ -324,11 +315,9 @@ whitelist:
 #  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
-  type: liquid
-  path: /categories/
+  type: false
 tag_archive:
-  type: liquid
-  path: /tags/
+  type: false
 # https://github.com/jekyll/jekyll-archives
 # jekyll-archives:
 #   enabled:

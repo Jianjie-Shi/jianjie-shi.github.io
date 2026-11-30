@@ -1,0 +1,96 @@
+- title:
+    en: Academic appointments
+    zh: 学术任职
+  entries:
+    - institution:
+        en: Hunan University
+        zh: 湖南大学
+      location:
+        en: Changsha, China
+        zh: 中国长沙
+      period:
+        en: September 2025–present
+        zh: 2025 年 9 月至今
+      roles:
+        en:
+          - Assistant Professor
+          - Postdoctoral Researcher (concurrent appointment)
+        zh:
+          - 助理教授
+          - 博士后研究人员（同时任职）
+      details:
+        en:
+          - Department of Insurance and Actuarial Science, College of Finance and Statistics
+        zh:
+          - 金融与统计学院保险与精算系
+    - institution:
+        en: Nanyang Technological University
+        zh: 南洋理工大学
+      location:
+        en: Singapore
+        zh: 新加坡
+      period:
+        en: November 2024–June 2025
+        zh: 2024 年 11 月至 2025 年 6 月
+      role:
+        en: Research Fellow
+        zh: 研究员
+      details:
+        en:
+          - Insurance Risk and Finance Research Centre
+        zh:
+          - 保险风险与金融研究中心
+
+- title:
+    en: Education
+    zh: 教育背景
+  entries:
+    - institution:
+        en: Monash University
+        zh: 莫纳什大学
+      location:
+        en: Melbourne, Australia
+        zh: 澳大利亚墨尔本
+      period:
+        en: August 2019–September 2024
+        zh: 2019 年 8 月至 2024 年 9 月
+      role:
+        en: Doctor of Philosophy
+        zh: 博士
+      details:
+        en:
+          - Department of Econometrics and Business Statistics
+        zh:
+          - 计量经济学与商业统计系
+      thesis: Bayesian Time Series Modelling of Mortality Data
+      supervisors:
+        en: Prof. Catherine Forbes and Prof. Dan Zhu
+        zh: Catherine Forbes 教授、Dan Zhu 教授
+    - institution:
+        en: The Australian National University
+        zh: 澳大利亚国立大学
+      location:
+        en: Canberra, Australia
+        zh: 澳大利亚堪培拉
+      period:
+        en: February 2017–December 2018
+        zh: 2017 年 2 月至 2018 年 12 月
+      role:
+        en: Master of Statistics with Commendation
+        zh: 统计学硕士（with Commendation）
+    - institution:
+        en: Sun Yat-sen University
+        zh: 中山大学
+      location:
+        en: Guangzhou, China
+        zh: 中国广州
+      period:
+        en: September 2011–June 2016
+        zh: 2011 年 9 月至 2016 年 6 月
+      roles:
+        en:
+          - Bachelor of Science in Statistics
+          - Bachelor of Management in Financial Management
+        zh:
+          - 统计学专业理学学士
+          - 财务管理专业管理学学士
