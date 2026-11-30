@@ -3,17 +3,19 @@
     zh: 湖南大学
   courses:
     - title: Actuarial Models
+      title_zh: 精算模型
       role:
         en: Lecturer
-        zh: 主讲教师
+        zh: 授课教师
       period:
         en: Academic year 2026–2027 · Fall semester
         zh: 2026–2027 学年 · 秋季学期
       codes: FI05049
     - title: Risk Modelling
+      title_zh: 风险建模
       role:
         en: Lecturer
-        zh: 主讲教师
+        zh: 授课教师
       period:
         en: Academic year 2025–2026 · Spring semester
         zh: 2025–2026 学年 · 春季学期
@@ -24,17 +26,19 @@
     zh: 莫纳什大学
   courses:
     - title: Applied Insurance Methods
+      title_zh: 保险应用方法
       role:
         en: Tutor
-        zh: 辅导课教师（Tutor）
+        zh: 助教
       period:
         en: 2022 and 2023 · Semester 2
         zh: 2022、2023 年 · 第二学期
       codes: ETC3420 / ETC5342
     - title: Financial Mathematics Under Uncertainty
+      title_zh: 不确定性下的金融数学
       role:
         en: Tutor
-        zh: 辅导课教师（Tutor）
+        zh: 助教
       period:
         en: 2022 and 2023 · Semester 1
         zh: 2022、2023 年 · 第一学期

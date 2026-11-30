@@ -10,13 +10,16 @@ en:
 zh:
   home: /zh/
   name: 中文
+  author_name: 史健杰
+  site_title: 史健杰的个人主页
+  description: 史健杰，湖南大学金融与统计学院助理教授，研究领域包括保险与精算、死亡率建模、长寿风险、养老金及贝叶斯计量经济学。
   menu: 打开导航菜单
   contact: 联系方式
   email: 电子邮件
   follow: "关注："
   sitemap: 网站地图
-  powered_by: 基于
+  powered_by: 技术支持
   role: 助理教授
-  bio: 湖南大学金融与统计学院保险与精算系
-  location: 中国，长沙
+  bio: 湖南大学金融与统计学院保险精算系
+  location: 中国 · 长沙
   employer: 湖南大学

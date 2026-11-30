@@ -7,6 +7,6 @@ lang: zh
 lang_pair: /publications/
 ---
 
-您也可以在我的 [Google Scholar 主页]({{ site.author.googlescholar }})查看相关研究。
+以下为我的已发表论文。更多信息请见 [Google Scholar 主页]({{ site.author.googlescholar }})。
 
 {% include publication-list.html %}

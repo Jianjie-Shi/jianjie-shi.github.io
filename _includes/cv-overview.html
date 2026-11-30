@@ -28,10 +28,10 @@
         <p class="academic-details">{{ detail | escape }}</p>
         {% endfor %}
         {% if entry.thesis %}
-        <p class="academic-details">{% if cv_language == 'zh' %}博士论文{% else %}Thesis{% endif %}: <em>{{ entry.thesis | escape }}</em></p>
+        <p class="academic-details">{% if cv_language == 'zh' %}博士论文：{% else %}Thesis: {% endif %}<em>{{ entry.thesis | escape }}</em></p>
         {% endif %}
         {% if entry.supervisors %}
-        <p class="academic-details">{% if cv_language == 'zh' %}导师{% else %}Supervisors{% endif %}: {{ entry.supervisors[cv_language] | escape }}</p>
+        <p class="academic-details">{% if cv_language == 'zh' %}导师：{% else %}Supervisors: {% endif %}{{ entry.supervisors[cv_language] | escape }}</p>
         {% endif %}
       </div>
     </article>
