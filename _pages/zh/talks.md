@@ -9,38 +9,38 @@ lang_pair: /talks/
 
 ## 2026 年
 
-- **10 月** — 第三届大湾区计量经济学研究组年会（GBESG 2026）
-- **7 月** — 第十六届中国保险与风险管理国际会议（CICIRM 2026）
-- **6 月** — 第29届保险、数学与经济学国际大会（IME 2026）
-- **6 月** — 计量经济学会2026年北美夏季会议
+- **10 月** — 第三届粤港澳大湾区计量经济学研究国际学术年会（GBESG 2026）
+- **7 月** — 第十六届中国保险与风险管理国际年会（CICIRM 2026）
+- **6 月** — 29th International Congress on Insurance: Mathematics and Economics (IME 2026)
+- **6 月** — 2026 North America Summer Meeting of the Econometric Society
 
 ## 2024 年
 
-- **7 月** — 第二届精算、数量金融与风险管理国际会议
-- **7 月** — 第27届保险、数学与经济学国际大会（IME 2024）
-- **6 月** — 2024年保险与精算国际会议
-- **6 月** — 国际应用计量经济学协会2024年年会（IAAE）
+- **7 月** — 第二届精算、量化金融与风险管理国际会议
+- **7 月** — 27th International Congress on Insurance: Mathematics and Economics (IME 2024)
+- **6 月** — 2024保险与精算国际研讨会
+- **6 月** — 2024 Annual Meeting of the International Association for Applied Econometrics (IAAE)
 
 ## 2023 年
 
-- **12 月** — CQU 2023年秋季青年学者线上论坛
-- **12 月** — 2023年贝叶斯非参数方法交流研讨会
-- **11 月** — 2023年澳大利亚与新西兰精算教育与研究研讨会
-- **7 月** — 第26届保险、数学与经济学国际大会（IME 2023）
-- **6 月** — 国际应用计量经济学协会2023年年会（IAAE）
-- **6 月** — 2023年墨尔本贝叶斯计量经济学研讨会
+- **12 月** — 2023重庆大学海内外优秀青年学者论坛（秋季） · 线上
+- **12 月** — Bayesian Nonparametrics Networking Workshop 2023
+- **11 月** — 2023 Australasian Actuarial Education and Research Symposium
+- **7 月** — 26th International Congress on Insurance: Mathematics and Economics (IME 2023)
+- **6 月** — 2023 Annual Meeting of the International Association for Applied Econometrics (IAAE)
+- **6 月** — Melbourne Bayesian Econometrics Workshop 2023
 
 ## 2022 年
 
-- **12 月** — 时间序列与预测研讨会（TSF 2022）
-- **11 月** — 2022年澳大利亚与新西兰精算教育与研究研讨会
+- **12 月** — Time Series and Forecasting Symposium (TSF 2022)
+- **11 月** — 2022 Australasian Actuarial Education and Research Symposium
 
 ## 2021 年
 
-- **12 月** — 第14届 ERCIM 计算与方法统计国际会议暨第15届计算与金融计量经济学国际会议（线上）
-- **11 月** — Insights 专场：精算博士前沿研究三分钟展示（线上）
-- **7 月** — 第24届保险、数学与经济学国际大会（IME 2021，线上）
+- **12 月** — 14th International Conference of the ERCIM WG on Computational and Methodological Statistics and 15th International Conference on Computational and Financial Econometrics · 线上
+- **11 月** — Insights Session: Discover Cutting Edge Actuarial Doctoral Research in 3 minutes · 线上
+- **7 月** — 24th International Congress on Insurance: Mathematics and Economics (IME 2021) · 线上
 
 ## 2020 年
 
-- **8 月** — 第55届精算研究会议（ARC 2020，线上）
+- **8 月** — 55th Actuarial Research Conference (ARC 2020) · 线上
